@@ -59,27 +59,9 @@ ayursutra/
 
 └── README.md
 ```
-
 ---
 
-# Backend — Files
-
-All backend files below. Create a folder `backend` and add these files.
-
-### frontend/src/index.js
-
-```js
-import React from 'react';
-import { createRoot } from 'react-dom/client';
-import App from './App';
-import './index.css';
-
-createRoot(document.getElementById('root')).render(<App />);
-```
-
----
-
-<!-- ## .env (example)
+<!-- ## .env 
 
 ```
 MONGO_URI=mongodb://127.0.0.1:27017/ayursutra
